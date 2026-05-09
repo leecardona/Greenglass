@@ -6,7 +6,7 @@ Built for modern edge operations, Greenglass enables organizations to standardiz
 
 Greenglass is designed to support enterprise and regulated environments where fleet consistency, secure deployment pipelines, operational visibility, and compliance automation are critical requirements.
 
-# Core Capabilities
+## Core Capabilities
 
 * Python-based AWS CDK framework for AWS IoT Greengrass V2
 * Fleet-scale provisioning and lifecycle management
@@ -19,7 +19,7 @@ Greenglass is designed to support enterprise and regulated environments where fl
 * CI/CD pipeline integration for continuous deployment and compliance validation
 * Extensible construct library for reusable edge infrastructure patterns
 
-# Target Use Cases
+## Target Use Cases
 
 * Industrial IoT (IIoT)
 * Manufacturing and factory edge
@@ -29,7 +29,7 @@ Greenglass is designed to support enterprise and regulated environments where fl
 * Secure software delivery for Greengrass fleets
 * Edge platform standardization and governance
 
-#Design Goals
+## Design Goals
 
 Greenglass emphasizes:
 
